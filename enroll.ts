@@ -132,7 +132,7 @@ try {
     `Success! Check out your TX here: https://explorer.solana.com/tx/${signatureSubmit}?cluster=devnet`
   );
 } catch (e) {
-  console.error("Oops, transaction failed:");
+  console.error("Oops, transaction failed:", e);
 
   if (e && typeof e === "object" && "data" in e) {
     console.error("Extra error data:", (e as any).data);
